@@ -436,6 +436,48 @@ h1 span {
 	margin-bottom: 9px;
 }
 
+.version-cards {
+	align-items: stretch;
+}
+
+.version-card {
+	display: flex;
+	flex-direction: column;
+}
+
+.version-label {
+	color: var(--blue);
+	font-size: .73rem;
+	font-weight: 700;
+	letter-spacing: .1em;
+	margin-bottom: 13px;
+	text-transform: uppercase;
+}
+
+.version-stats {
+	border-top: 1px solid var(--line);
+	color: var(--muted);
+	font-size: .9rem;
+	list-style: none;
+	margin: 8px 0 22px;
+	padding: 14px 0 0;
+}
+
+.version-stats li {
+	margin: 5px 0;
+}
+
+.version-stats strong {
+	color: var(--ink);
+}
+
+.version-card .special {
+	color: var(--blue);
+	font-size: .9rem;
+	font-weight: 700;
+	margin-top: auto;
+}
+
 .score-band {
 	background: var(--ink);
 	color: white;
@@ -590,6 +632,14 @@ kbd {
 }
 
 @media (max-width: 760px) {
+	.site-header {
+		flex-wrap: wrap;
+	}
+
+	.nav-links {
+		flex-wrap: wrap;
+	}
+
 	.hero-inner {
 		gap: 30px;
 		grid-template-columns: 1fr;
@@ -617,6 +667,11 @@ kbd {
 @media (max-width: 520px) {
 	.site-header {
 		padding: 17px 20px;
+	}
+
+	.nav-links {
+		justify-content: space-between;
+		width: 100%;
 	}
 
 	.brand {

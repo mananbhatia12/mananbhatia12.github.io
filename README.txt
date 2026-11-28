@@ -9,6 +9,7 @@ Pages
 index.html       Game overview and objective
 generic.html     How to play and keyboard controls
 elements.html    Game mechanics and components
+versions.html    Comparison of game versions 1, 2, and 3
 game.css         Shared visual theme and responsive layout
 
 Game quick guide
